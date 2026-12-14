@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia de publicação da vitrine</title>
+<meta name="claude:search" content="Guia passo a passo, em português, para publicar de graça uma vitrine de links de afiliado no GitHub Pages, criar o token do painel, configurar links do Mercado Livre, Shopee e AliExpress e trocar o link da bio do Instagram.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111418);--ink:light-dark(#14171f,#eef0f4);--mut:light-dark(#5b6272,#a3a9b6);--brand:#2346ff;--soft:light-dark(#f1f3fa,#1b1f27);--acc:#ffd23f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Archivo',system-ui,sans-serif;overflow-x:clip}
+code{background:var(--soft);padding:1px 6px;border-radius:6px;font-size:.92em;overflow-wrap:anywhere}
+a{color:var(--brand)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hd{background:var(--brand);color:#fff;padding:40px 18px 34px}
+.hd div{max-width:760px;margin:0 auto}
+.hd h1{font-size:clamp(30px,7vw,46px);line-height:1.05;margin:0 0 10px}
+.hd p{margin:0;max-width:60ch;opacity:.95}
+.road{display:flex;gap:6px;flex-wrap:wrap;margin-top:18px}
+.road a{background:rgba(255,255,255,.16);color:#fff;text-decoration:none;padding:8px 12px;border-radius:999px;font-weight:600;font-size:14px}
+</style>
+<header class="hd"><div>
+ <h1>Do zero ao link na bio, de graça</h1>
+ <p>Sua vitrine roda no GitHub Pages (grátis, sem servidor). Você edita tudo pelo painel no celular. A automação da Shopee e do AliExpress é opcional e também é gratuita (Cloudflare).</p>
+ <nav class="road"><a href="#s1">1. GitHub</a><a href="#s2">2. Enviar arquivos</a><a href="#s3">3. Publicar</a><a href="#s4">4. Token</a><a href="#s5">5. Painel</a><a href="#s6">6. Links de afiliado</a><a href="#s7">7. Automação</a><a href="#s8">8. Instagram</a></nav>
+</div></header>
+
+<style>
+main{max-width:760px;margin:0 auto;padding:10px 18px 60px}
+section{padding:26px 0;border-bottom:1px solid var(--soft)}
+h2{font-size:clamp(22px,5vw,28px);line-height:1.15;margin:0 0 10px;display:flex;gap:12px;align-items:baseline}
+h2 span{flex:none;width:38px;height:38px;border-radius:50%;background:var(--acc);color:#14171f;display:grid;place-items:center;font-size:18px}
+ol,ul{padding-left:22px}li{margin:6px 0}
+.tip{background:var(--soft);border-left:4px solid var(--acc);padding:12px 14px;border-radius:10px;font-size:15px;margin:12px 0}
+.tbl{display:grid;gap:8px;margin:10px 0}
+.tbl div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:10px;background:var(--soft);padding:10px 12px;border-radius:10px;font-size:15px}
+@media(max-width:520px){.tbl div{grid-template-columns:1fr;gap:2px}}
+</style>
+<main>
+<section id="s1"><h2><span>1</span>Crie sua conta no GitHub</h2>
+<ol><li>Entre em <a href="https://github.com/signup">github.com/signup</a> e crie uma conta gratuita. O nome de usuário vira parte do endereço do site (ex.: <code>voltandodepatinete.github.io</code>).</li>
+<li>Confirme o e-mail.</li></ol>
+<div class="tip">Faça os passos 1 a 4 no computador uma única vez. Depois disso, tudo é feito pelo celular.</div></section>
+
+<section id="s2"><h2><span>2</span>Crie o repositório e envie os arquivos</h2>
+<ol><li>Descompacte o arquivo <code>vitrine.zip</code> no computador.</li>
+<li>No GitHub, toque em <b>+</b> (canto superior) → <b>New repository</b>.</li>
+<li>Nome: <code>vitrine</code>. Marque <b>Public</b> (o GitHub Pages gratuito exige repositório público; seus tokens e chaves nunca ficam nele). Clique em <b>Create repository</b>.</li>
+<li>Na página do repositório, clique em <b>uploading an existing file</b>, arraste <b>o conteúdo</b> da pasta descompactada (<code>index.html</code>, <code>admin.html</code>, <code>guia.html</code> e as pastas <code>data</code>, <code>images</code>, <code>worker</code>) e clique em <b>Commit changes</b>.</li></ol>
+<div class="tip">Confira se o <code>index.html</code> ficou na raiz do repositório, e não dentro de uma subpasta.</div></section>
+
+<section id="s3"><h2><span>3</span>Ligue o GitHub Pages</h2>
+<ol><li>No repositório: <b>Settings</b> → <b>Pages</b>.</li>
+<li>Em <b>Source</b>, escolha <b>Deploy from a branch</b>; branch <b>main</b>, pasta <b>/(root)</b>; <b>Save</b>.</li>
+<li>Em 1 a 2 minutos aparece o endereço: <code>https://SEU-USUARIO.github.io/vitrine/</code>. Abra e confira.</li></ol>
+<div class="tip">Quer um endereço mais curto? Se você nomear o repositório exatamente <code>SEU-USUARIO.github.io</code>, o site fica em <code>https://SEU-USUARIO.github.io/</code>. Domínio próprio (ex.: .com.br) também funciona em Settings → Pages → Custom domain; só o domínio é pago.</div></section>
+
+<section id="s4"><h2><span>4</span>Crie o token do painel</h2>
+<p>O token é a "chave" que deixa o painel salvar alterações no seu site.</p>
+<ol><li>Clique na sua foto → <b>Settings</b> → <b>Developer settings</b> → <b>Personal access tokens</b> → <b>Fine-grained tokens</b> → <b>Generate new token</b>.</li>
+<li>Nome: <code>painel vitrine</code>. Expiration: até 1 ano (anote para renovar).</li>
+<li><b>Repository access</b>: <b>Only select repositories</b> → escolha <code>vitrine</code>.</li>
+<li><b>Permissions</b> → <b>Repository permissions</b> → <b>Contents</b>: <b>Read and write</b>.</li>
+<li><b>Generate token</b> e copie (começa com <code>github_pat_</code>). Ele só aparece uma vez.</li></ol>
+<div class="tip">Nunca cole o token em lugar nenhum além do painel. Se vazar, apague-o no GitHub e crie outro.</div></section>
+
+<section id="s5"><h2><span>5</span>Use o painel pelo celular</h2>
+<ol><li>Abra <code>https://SEU-USUARIO.github.io/vitrine/admin.html</code> e adicione aos favoritos (ou "Adicionar à tela inicial").</li>
+<li>Digite seu usuário, o nome do repositório (<code>vitrine</code>) e o token → <b>Entrar</b>.</li>
+<li>Edite produtos, categorias, perfil e cores. A prévia mostra o resultado na hora.</li>
+<li>Toque em <b>Salvar e publicar</b>. Em cerca de 1 minuto o site está atualizado.</li></ol>
+<div class="tip">Na lista de produtos, o selo verde <b>afiliado</b> indica link certo; o laranja <b>sem afiliado</b> mostra o que falta converter. Faça um backup de vez em quando na aba Backup.</div></section>
+
+<section id="s6"><h2><span>6</span>Links de afiliado: como fica automático</h2>
+<div class="tbl">
+<div><b>Mercado Livre</b><span>Na aba <b>Links de afiliado</b>, preencha <code>matt_word</code> e <code>matt_tool</code> (gere um link no Gerador de links do ML, abra no navegador e copie esses dois valores do endereço). A partir daí, qualquer link comum do ML que você colar é convertido sozinho. Teste um link numa aba anônima antes de confiar 100%.</span></div>
+<div><b>Shopee</b><span>Sem automação: no app, <i>Eu → Afiliados → Obter link</i> e cole o link <code>s.shopee.com.br</code>. Com automação (passo 7): cole o link normal do produto.</span></div>
+<div><b>AliExpress</b><span>Sem automação: gere o link no Portals (<code>s.click.aliexpress.com</code>) e cole. Com automação (passo 7): cole o link normal.</span></div>
+</div>
+<p>O botão de compartilhar de cada produto envia o seu link de afiliado, com o texto que você definir na aba Perfil.</p></section>
+
+<section id="s7"><h2><span>7</span>Automação Shopee e AliExpress (opcional)</h2>
+<p><b>a) Peça acesso às APIs</b> (gratuito, sujeito a aprovação de cada loja):</p>
+<ul><li>Shopee: em <a href="https://affiliate.shopee.com.br">affiliate.shopee.com.br</a>, seção <b>Open API</b> → anote <b>App ID</b> e <b>Secret</b>.</li>
+<li>AliExpress: em <a href="https://portals.aliexpress.com">portals.aliexpress.com</a>, <b>Tools → API</b>: solicite acesso, anote <b>App Key</b>, <b>App Secret</b> e seu <b>Tracking ID</b>.</li></ul>
+<p><b>b) Crie o Worker na Cloudflare</b> (plano gratuito):</p>
+<ol><li>Crie conta em <a href="https://dash.cloudflare.com/sign-up">dash.cloudflare.com</a>.</li>
+<li><b>Workers &amp; Pages</b> → <b>Create</b> → <b>Create Worker</b> → nome <code>vitrine-api</code> → <b>Deploy</b>.</li>
+<li><b>Edit code</b>: apague tudo, cole o conteúdo de <code>worker/worker.js</code> → <b>Deploy</b>.</li>
+<li><b>Settings → Variables and Secrets</b>, adicione como <b>Secret</b>:
+ <div class="tbl"><div><code>ADMIN_KEY</code><span>uma senha forte que você inventa</span></div><div><code>ALLOWED_ORIGIN</code><span><code>https://SEU-USUARIO.github.io</code></span></div><div><code>SHOPEE_APP_ID</code> / <code>SHOPEE_SECRET</code><span>da Shopee</span></div><div><code>ALI_APP_KEY</code> / <code>ALI_APP_SECRET</code> / <code>ALI_TRACKING_ID</code><span>do AliExpress</span></div></div></li>
+<li>Copie o endereço do Worker (ex.: <code>https://vitrine-api.seunome.workers.dev</code>).</li>
+<li>No painel, aba <b>Links de afiliado</b>: cole o endereço e a <code>ADMIN_KEY</code> → <b>Testar conexão</b> → <b>Salvar</b>.</li></ol>
+<p>Pronto: ao colar um link no produto e tocar em <b>Gerar link de afiliado e buscar dados</b>, o painel preenche o link de afiliado, o nome, a foto e o preço. Em <b>Ações em massa</b> você converte todos de uma vez e busca as fotos que faltam.</p>
+<div class="tip">Pode ligar só a Shopee, só o AliExpress ou nenhum: o que não tiver chave continua funcionando do jeito manual.</div></section>
+
+<section id="s8"><h2><span>8</span>Troque o link no Instagram</h2>
+<ol><li>Instagram → <b>Editar perfil</b> → <b>Links</b>.</li>
+<li>Substitua o link do Linktree por <code>https://SEU-USUARIO.github.io/vitrine/</code>.</li>
+<li>Abra pelo seu próprio perfil e teste um produto e o botão de compartilhar.</li></ol>
+<div class="tip">Mantenha o Linktree ativo por alguns dias, até ter certeza de que está tudo certo.</div></section>
+</main>
+</body>
+</html>

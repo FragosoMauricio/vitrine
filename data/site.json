@@ -1,0 +1,429 @@
+{
+ "version": 1,
+ "profile": {
+  "name": "Voltando de Patinete",
+  "bio": "Explorando a cidade de patinete. Dicas, equipamentos e tudo que eu uso no rolê.",
+  "avatar": "https://ugc.production.linktr.ee/36210657-9f43-43d1-8e10-e50ffd14cd7b_d81d2d53125fe61699b3a66c33e2257a-tplv-tiktokx-cropcenter-1080-1080.jpeg?io=true&size=avatar-v3_0",
+  "socials": [
+   {
+    "type": "instagram",
+    "url": "https://www.instagram.com/voltandodepatinete"
+   },
+   {
+    "type": "youtube",
+    "url": ""
+   },
+   {
+    "type": "tiktok",
+    "url": ""
+   }
+  ],
+  "shareText": "Olha esse achado que o Voltando de Patinete indicou: {produto}"
+ },
+ "theme": {
+  "preset": "cobalto",
+  "bg": "#f3f5fb",
+  "surface": "#ffffff",
+  "ink": "#12151c",
+  "muted": "#5b6272",
+  "brand": "#2346ff",
+  "brandInk": "#ffffff",
+  "accent": "#ffd23f",
+  "font": "Archivo",
+  "radius": 18,
+  "cardWidth": 220,
+  "showPrices": true,
+  "showSearch": true
+ },
+ "affiliate": {
+  "mlWord": "",
+  "mlTool": "",
+  "workerUrl": ""
+ },
+ "categories": [
+  {
+   "id": "acessorios",
+   "name": "Acessórios",
+   "products": [
+    {
+     "id": "p1",
+     "title": "Bico presilha metal universal",
+     "desc": "Bico de metal para calibrar o pneu sem vazar ar.",
+     "url": "https://s.shopee.com.br/2qRVVfjyZF",
+     "store": "shopee",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p2",
+     "title": "Compressor de ar portátil",
+     "desc": "Calibre os pneus em qualquer lugar, cabe na bolsa.",
+     "url": "https://s.shopee.com.br/1gFY5eZP7s",
+     "store": "shopee",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p3",
+     "title": "LED com controle remoto",
+     "desc": "O meu favorito: iluminação com controle remoto.",
+     "url": "https://s.click.aliexpress.com/e/_c3jiIuVF",
+     "store": "aliexpress",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p4",
+     "title": "Fita LED RGB bluetooth",
+     "desc": "Fita colorida controlada pelo celular.",
+     "url": "https://s.click.aliexpress.com/e/_c32arXIv",
+     "store": "aliexpress",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p5",
+     "title": "Pneu para asfalto",
+     "desc": "Mais aderência e conforto no asfalto.",
+     "url": "https://s.click.aliexpress.com/e/_c2xy8y6R",
+     "store": "aliexpress",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p6",
+     "title": "Luz dianteira (farol)",
+     "desc": "Farol forte para rodar à noite com segurança.",
+     "url": "https://s.click.aliexpress.com/e/_c3Z9GBb5",
+     "store": "aliexpress",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p7",
+     "title": "Parafusos de fixação para deck",
+     "desc": "Reposição dos parafusos do deck.",
+     "url": "https://s.click.aliexpress.com/e/_c374aqLD",
+     "store": "aliexpress",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p8",
+     "title": "Organizador de cabos",
+     "desc": "Deixa a fiação do guidão limpa e protegida.",
+     "url": "https://s.click.aliexpress.com/e/_c38hQEtd",
+     "store": "aliexpress",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p9",
+     "title": "Suporte para descanso (pé)",
+     "desc": "Apoio extra para os pés em trajetos longos.",
+     "url": "https://s.click.aliexpress.com/e/_c4sVjtZh",
+     "store": "aliexpress",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p10",
+     "title": "Amortecedor para G3/G4 (com suportes)",
+     "desc": "Kit de amortecedor com suportes para Honeywhale G3/G4.",
+     "url": "https://s.click.aliexpress.com/e/_c2QbgdJ5",
+     "store": "aliexpress",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p11",
+     "title": "Freios hidráulicos",
+     "desc": "Frenagem mais firme e progressiva.",
+     "url": "https://s.click.aliexpress.com/e/_c4tSaorD",
+     "store": "aliexpress",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p12",
+     "title": "Smartwatch Huawei Watch Fit 4 Pro",
+     "desc": "Relógio esportivo com GPS para acompanhar seus rolês.",
+     "url": "https://meli.la/1tBgXkb",
+     "store": "ml",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p13",
+     "title": "Smartwatch Huawei Watch GT 6 Pro 46mm",
+     "desc": "Bateria longa e GPS de alta precisão.",
+     "url": "https://meli.la/25gyZgK",
+     "store": "ml",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p14",
+     "title": "Bolsa frontal rígida Honeywhale 4L",
+     "desc": "Bolsa de guidão para levar o essencial.",
+     "url": "https://meli.la/2wTDNk3",
+     "store": "ml",
+     "image": "",
+     "price": "",
+     "active": true
+    }
+   ]
+  },
+  {
+   "id": "epis",
+   "name": "Equipamentos de segurança (EPIs)",
+   "products": [
+    {
+     "id": "p15",
+     "title": "Capacete completo (fechado)",
+     "desc": "Proteção total para a cabeça e o rosto.",
+     "url": "https://s.click.aliexpress.com/e/_c3dEF6l5",
+     "store": "aliexpress",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p16",
+     "title": "Kit joelheira e cotoveleira",
+     "desc": "Combo de proteção para joelhos e cotovelos.",
+     "url": "https://s.click.aliexpress.com/e/_c31j3Fob",
+     "store": "aliexpress",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p17",
+     "title": "Luva X11 Blackout 2",
+     "desc": "Luva com proteção e boa pegada no guidão.",
+     "url": "https://meli.la/2QSFZL8",
+     "store": "ml",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p18",
+     "title": "Capacete de bicicleta com abas de ouvido",
+     "desc": "Mais conforto e proteção no frio.",
+     "url": "https://meli.la/2DAq5SV",
+     "store": "ml",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p19",
+     "title": "Capacete Fox Proframe fullface (MIPS)",
+     "desc": "Fullface leve e ventilado, com tecnologia MIPS.",
+     "url": "https://meli.la/2twCfcK",
+     "store": "ml",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p20",
+     "title": "Capacete de bicicleta infantil",
+     "desc": "Para a criançada andar segura. Quatro cores.",
+     "url": "https://meli.la/2cPJ7zZ",
+     "store": "ml",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p21",
+     "title": "Capacete fechado com viseira",
+     "desc": "Fechado, com viseira, para ciclismo e patinete.",
+     "url": "https://meli.la/1hwXyGs",
+     "store": "ml",
+     "image": "",
+     "price": "",
+     "active": true
+    }
+   ]
+  },
+  {
+   "id": "patinetes",
+   "name": "Patinetes",
+   "products": [
+    {
+     "id": "p22",
+     "title": "Honeywhale G3 Pro",
+     "desc": "Patinete elétrico adulto, equilíbrio entre potência e autonomia.",
+     "url": "https://meli.la/1nMmCGf",
+     "store": "ml",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p23",
+     "title": "Honeywhale G4 Max",
+     "desc": "O topo de linha: potência e autonomia de sobra.",
+     "url": "https://meli.la/2mhhdqb",
+     "store": "ml",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p24",
+     "title": "Honeywhale G2 Pro",
+     "desc": "Patinete elétrico adulto para o dia a dia.",
+     "url": "https://meli.la/1BGXYiR",
+     "store": "ml",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p25",
+     "title": "Honeywhale E9 Max-N",
+     "desc": "Modelo urbano disponível na Shopee.",
+     "url": "https://s.shopee.com.br/W3aUjkQhG",
+     "store": "shopee",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p26",
+     "title": "Honeywhale T4A",
+     "desc": "Compacto e prático para a cidade.",
+     "url": "https://s.shopee.com.br/3B4LfKNBxL",
+     "store": "shopee",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p27",
+     "title": "Honeywhale M2 Pro 500W",
+     "desc": "Motor de 500W para subidas tranquilas.",
+     "url": "https://s.shopee.com.br/8V5s0mBm6u",
+     "store": "shopee",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p28",
+     "title": "Honeywhale E10s infantil",
+     "desc": "Patinete elétrico para crianças.",
+     "url": "https://meli.la/1vjzN3J",
+     "store": "ml",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p29",
+     "title": "Honeywhale M2 Max-B",
+     "desc": "Patinete elétrico adulto com mais autonomia.",
+     "url": "https://meli.la/2bPzUHz",
+     "store": "ml",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p30",
+     "title": "Honeywhale GT1 Mini 4000W",
+     "desc": "Monstro de 4000W para quem quer performance.",
+     "url": "https://meli.la/1dyrQTi",
+     "store": "ml",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p31",
+     "title": "Honeywhale GT1 Mini",
+     "desc": "Versão GT1 Mini.",
+     "url": "https://meli.la/1ZSVWUa",
+     "store": "ml",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p32",
+     "title": "Honeywhale H2D Ultra",
+     "desc": "Patinete elétrico H2D Ultra.",
+     "url": "https://meli.la/1oiqPtq",
+     "store": "ml",
+     "image": "",
+     "price": "",
+     "active": true
+    }
+   ]
+  },
+  {
+   "id": "bicicletas",
+   "name": "Bicicletas elétricas",
+   "products": [
+    {
+     "id": "p33",
+     "title": "Honeywhale K6s",
+     "desc": "Bicicleta elétrica com bateria de lítio.",
+     "url": "https://meli.la/1jzCJ7u",
+     "store": "ml",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p34",
+     "title": "Honeywhale K6 Pro",
+     "desc": "Bicicleta elétrica adulto, versão Pro.",
+     "url": "https://meli.la/2j434DW",
+     "store": "ml",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p35",
+     "title": "Yoo Mobility Y-200",
+     "desc": "Bicicleta elétrica urbana Y-200.",
+     "url": "https://meli.la/1uS3bLy",
+     "store": "ml",
+     "image": "",
+     "price": "",
+     "active": true
+    },
+    {
+     "id": "p36",
+     "title": "Inow V35 1000W",
+     "desc": "Bicicleta elétrica com motor de 1000W.",
+     "url": "https://meli.la/1r69hT6",
+     "store": "ml",
+     "image": "",
+     "price": "",
+     "active": true
+    }
+   ]
+  }
+ ]
+}
