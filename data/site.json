@@ -21,12 +21,12 @@
   "shareText": "Olha esse achado que o Voltando de Patinete indicou: {produto}"
  },
  "theme": {
-  "preset": "cobalto",
-  "bg": "#f3f5fb",
-  "surface": "#ffffff",
-  "ink": "#12151c",
-  "muted": "#5b6272",
-  "brand": "#2346ff",
+  "preset": "asfalto",
+  "bg": "#15171c",
+  "surface": "#1f232b",
+  "ink": "#f2f3f5",
+  "muted": "#a3a9b6",
+  "brand": "#ff5a1f",
   "brandInk": "#ffffff",
   "accent": "#ffd23f",
   "font": "Archivo",
